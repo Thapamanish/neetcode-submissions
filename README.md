@@ -2,13 +2,17 @@
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
----
+A personal practice log of Java submissions from NeetCode. Browse by problem to compare earlier and later attempts.
 
-## What is this?
+## Browse submissions
 
-[NeetCode.io](https://neetcode.io) is a coding interview preparation platform featuring curated problems, video solutions, and an in-browser code editor. This repository is automatically populated with your accepted (or all) solutions using the **GitHub Sync** feature.
+| Problem | What to open |
+| --- | --- |
+| Two Integer Sum | [All saved submissions](Data%20Structures%20%26%20Algorithms/two-integer-sum) |
+| Binary Search | [All saved submissions](Data%20Structures%20%26%20Algorithms/binary-search) |
+| Lowest Common Ancestor in BST | [Java submission](Data%20Structures%20%26%20Algorithms/lowest-common-ancestor-in-binary-search-tree/submission-0.java) |
 
----
+The files are individual online-judge submissions. Use the corresponding NeetCode problem to run or submit a solution in its original environment.
 
 ## How GitHub Sync works
 
@@ -33,14 +37,14 @@ Solutions are organized by topic folder, then problem ID. Each submission is sto
 
 **Example:**
 ```
-Data Structures & Algorithms/two-integer-sum/submission-0.py
-Data Structures & Algorithms/binary-search/submission-0.ts
-Python For Beginners/python-hello-world/submission-0.py
+Data Structures & Algorithms/two-integer-sum/submission-0.java
+Data Structures & Algorithms/two-integer-sum/submission-1.java
+Data Structures & Algorithms/binary-search/submission-1.java
 ```
 
 ---
 
-## Supported languages
+## File extensions supported by GitHub Sync
 
 | Language | Extension |
 |---|---|
